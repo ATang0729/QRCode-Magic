@@ -2,6 +2,22 @@
 
 一个功能丰富的二维码生成和自定义工具。
 
+## 快速开始
+1. 克隆项目到本地
+```bash
+git clone https://github.com/your-username/QRCode-Magic.git
+```
+2. 安装依赖并部署
+```bash
+cd QRCode-Magic/backend
+pip install -r requirements.txt
+uvicorn main:app --reload
+
+cd ../frontend
+npm install
+npm start
+```
+
 ## 项目结构
 
 ```
